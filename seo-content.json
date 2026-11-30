@@ -1,0 +1,69 @@
+{
+  "origin": "https://restaurantsnearme.pages.dev",
+  "siteName": "Restaurants Near Me",
+  "slug": "restaurant-selection-and-food-safety-guide",
+  "categoryLabel": "restaurant",
+  "kicker": "Restaurant discovery and dining",
+  "title": "Choosing a Restaurant Near You: Menu, Dietary Needs, Hygiene and Booking Checks",
+  "description": "Compare nearby restaurants by cuisine, menu, dietary requirements, hygiene information, total cost and reservation details before you travel.",
+  "intro": "A nearby restaurant result should help you narrow the choices, but the right place depends on menu fit, dietary requirements, group size, travel time and current availability. Check the restaurant's own menu or contact channel for details that can change quickly.",
+  "guideCardTitle": "Restaurant guide: menu, dietary needs and booking checks",
+  "guideCardDescription": "Choose a restaurant with clear menu information and confirm availability before travelling.",
+  "sections": [
+    {
+      "heading": "Check the menu against the group's needs",
+      "body": "Look for cuisine, meal type, vegetarian and non-vegetarian options, children's choices and clearly described ingredients. If someone has a food allergy or strict dietary requirement, contact the restaurant and ask about the specific dish and kitchen cross-contact. A menu label alone cannot guarantee a dish is suitable.",
+      "points": [
+        "Confirm the current menu and serving hours with the restaurant.",
+        "Ask about ingredients and cross-contact for serious allergies.",
+        "Check whether special diets can be accommodated before booking.",
+        "For groups, ask whether the menu has set meals or sharing options."
+      ]
+    },
+    {
+      "heading": "Compare the full cost and booking conditions",
+      "body": "Menu prices may not include taxes, service charges, delivery fees or special event pricing. Ask about the total bill estimate, reservation deposit, cancellation policy and seating arrangements. For a large group, confirm the number of guests, arrival window and any time limit on the table.",
+      "points": [
+        "Check current menu prices and any applicable taxes or charges.",
+        "Confirm party size, date and arrival time for a reservation.",
+        "Ask about parking, accessibility and high-chair availability if needed.",
+        "Keep the reservation confirmation and restaurant phone number."
+      ]
+    },
+    {
+      "heading": "Use ratings carefully and verify recent details",
+      "body": "Ratings and reviews can help you shortlist places, but they are not a guarantee of food quality or service on a particular day. Look for recent, specific feedback and check whether the listing has current contact information. When the map does not show hours or a menu, contact the restaurant directly instead of assuming it is open.",
+      "points": [
+        "Look for recent feedback relevant to the service you need.",
+        "Confirm temporary closures or changed hours directly.",
+        "Check the address and entrance before setting out.",
+        "Report an outdated or incorrect listing so it can be reviewed."
+      ]
+    }
+  ],
+  "faqs": [
+    {
+      "q": "How do I find a restaurant that is open right now?",
+      "a": "Check the restaurant's current listing and then confirm by phone or its own website, particularly on holidays or late evenings. Posted hours can change."
+    },
+    {
+      "q": "How can I check whether a restaurant can handle food allergies?",
+      "a": "Contact the restaurant about the exact allergen and possible cross-contact in preparation. If staff cannot confirm a safe process, do not assume the dish is suitable."
+    },
+    {
+      "q": "Should I reserve a table for a large group?",
+      "a": "Confirm the party size, time, seating arrangement, deposit or cancellation terms directly with the restaurant before travelling."
+    },
+    {
+      "q": "Are online ratings a guarantee of restaurant quality?",
+      "a": "No. Reviews are one signal and may be subjective or outdated. Compare recent feedback and confirm menu, hygiene and availability directly."
+    }
+  ],
+  "sources": [
+    {
+      "label": "Food Safety and Standards Authority of India",
+      "url": "https://www.fssai.gov.in/",
+      "note": "Food safety information and regulatory resources."
+    }
+  ]
+}
