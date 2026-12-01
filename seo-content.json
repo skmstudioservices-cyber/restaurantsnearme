@@ -65,5 +65,66 @@
       "url": "https://www.fssai.gov.in/",
       "note": "Food safety information and regulatory resources."
     }
+  ],
+  "dateModified": "2026-12-01",
+  "relatedGuides": [
+    {
+      "slug": "restaurant-menu-dietary-and-food-safety-checklist",
+      "kicker": "Practical planning guide",
+      "categoryLabel": "restaurant",
+      "title": "Choosing a Restaurant: Menu, Dietary Needs, Hygiene and Booking Checks",
+      "description": "A useful restaurant-selection guide covering menu fit, dietary requirements, hygiene questions, accessibility, reservations and payment checks.",
+      "intro": "A restaurant map listing helps you find options nearby, but menus, opening hours, table availability and dietary practices can change. Check the restaurant's current information directly, especially when planning a group meal or managing an allergy.",
+      "sections": [
+        {
+          "heading": "Check the menu and dietary requirements",
+          "body": "Review the current menu and ask the restaurant how it handles dietary restrictions. Menu labels may not describe every ingredient or the risk of cross-contact in a shared kitchen. For a serious allergy, speak directly with staff and choose a place only when you are comfortable with the information provided.",
+          "points": [
+            "Check the current menu and portion or sharing options.",
+            "Ask staff about ingredients and possible cross-contact for allergies.",
+            "Do not assume a menu label guarantees a particular dietary outcome."
+          ]
+        },
+        {
+          "heading": "Confirm hours, reservations and accessibility",
+          "body": "Opening hours, seating and table availability can change on weekends, holidays or during private events. Confirm the time, party size and reservation name with the restaurant. Ask about step-free access, high chairs or seating arrangements when these affect your visit.",
+          "points": [
+            "Confirm opening hours and table availability for your chosen time.",
+            "Ask about accessibility or seating needs before arrival.",
+            "Keep the reservation confirmation and contact details handy."
+          ]
+        },
+        {
+          "heading": "Make informed hygiene and payment checks",
+          "body": "Look for clean dining areas and staff practices, and raise concerns with management rather than relying on a rating alone. Check the bill before paying and use the restaurant's displayed payment methods. If a food-safety issue arises, note the relevant details and use appropriate official complaint channels.",
+          "points": [
+            "Check that food and dining areas appear clean and well maintained.",
+            "Review the itemised bill before payment.",
+            "Use official consumer or food-safety channels for serious complaints."
+          ]
+        }
+      ],
+      "faqs": [
+        {
+          "q": "Can a restaurant listing guarantee that a dish is allergen-free?",
+          "a": "No. Ingredients and kitchen practices vary. Discuss allergies and cross-contact directly with restaurant staff before ordering."
+        },
+        {
+          "q": "Should I reserve a table before visiting?",
+          "a": "For groups, peak hours or special seating needs, confirm availability and reservation details directly with the restaurant."
+        },
+        {
+          "q": "Are online ratings enough to judge food hygiene?",
+          "a": "Ratings are only one signal and may be incomplete. Consider current conditions and use official food-safety information for formal concerns."
+        }
+      ],
+      "sources": [
+        {
+          "label": "Food Safety and Standards Authority of India",
+          "url": "https://www.fssai.gov.in/",
+          "note": "Official food-safety standards and consumer information."
+        }
+      ]
+    }
   ]
 }
